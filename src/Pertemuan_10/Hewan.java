@@ -1,4 +1,4 @@
-package Pertemuan_010;
+package Pertemuan_10;
 
 public class Hewan {
 
