@@ -13,7 +13,7 @@ public class FreeFire extends LayananGame {
     public boolean pilihPaket(Scanner input) {
 
         System.out.println("\n======= PAKET FREE FIRE =======");
-        System.out.println("1. 70 Diamond  - Rp10.000");
+        System.out.println("1. 70 Diamond  - Rp10.000");//alhalfeh
         System.out.println("2. 140 Diamond - Rp20.000");
         System.out.println("3. 355 Diamond - Rp50.000");
         System.out.print("Pilih paket: ");
