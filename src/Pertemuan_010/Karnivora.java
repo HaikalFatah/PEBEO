@@ -1,18 +1,18 @@
-package Pertemuan_10;
+package Pertemuan_010;
 
-public class Herbivora extends Hewan {
+public class Karnivora extends Hewan {
 
-    public Herbivora(String namaHewan, String habitat,
+    public Karnivora(String namaHewan, String habitat,
                      int umur, double berat) {
 
-        super(namaHewan, habitat, umur, berat, "Tumbuhan");
+        super(namaHewan, habitat, umur, berat, "Daging" );
     }
 
     @Override
     public void jenisMakanan() {
 
         System.out.println("Nama Hewan : " + getNamaHewan());
-        System.out.println("Jenis      : Herbivora");
+        System.out.println("Jenis      : Karnivora");
         System.out.println("Makanan    : " + getMakanan());
         System.out.println("Habitat    : " + getHabitat());
         System.out.println("Umur       : " + getUmur() + " tahun");
