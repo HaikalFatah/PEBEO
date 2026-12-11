@@ -1,3 +1,5 @@
+
+package Pertemuan_07;
 public class SimpleVariables {
     // Method untuk menghitung luas persegi
     static int hitungLuas(int sisi) {

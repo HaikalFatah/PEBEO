@@ -1,3 +1,4 @@
+    package Pertemuan_01;
 public class MenghitungLuasPersegiPanjang {
     // Fungsi
     static double hitungLuas(double panjang, double lebar) {

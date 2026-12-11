@@ -1,3 +1,5 @@
+package Pertemuan_06;
+
 import java.util.Scanner;
 
 public class project6 {
@@ -128,7 +130,7 @@ public class project6 {
         // Menggunakan metode pembayaran langsung untuk transaksi ini
 
         // Menghitung total harga
-        int totalHarga = topUp.hitungTotal();
+        int totalHarga = topUp.hitungTotal(harga, jumlah);
 
         // Menghitung diskon
         double diskon = topUp.hitungDiskon(totalHarga);

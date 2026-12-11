@@ -1,3 +1,4 @@
+package Pertemuan_01;
 public class MenghitungLuasSegitiga {
     // Fungsi
     static double hitungLuas(double alas, double tinggi) {
