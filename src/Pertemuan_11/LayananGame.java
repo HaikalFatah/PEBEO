@@ -4,6 +4,7 @@ package Pertemuan_11;
 import java.util.Scanner;
 
 public abstract class LayananGame {
+
     protected String namaGame;
     protected String nickname;
     protected String idPemain;
@@ -39,7 +40,9 @@ public abstract class LayananGame {
     public abstract boolean pilihPaket(Scanner input);
 
     public int hitungTotal() {
-        return harga * jumlah;
+        // Exception: ArithmeticException
+        // Menangani hasil perkalian yang melebihi batas integer.
+        return Math.multiplyExact(harga, jumlah);
     }
 
     public int hitungDiskon(int total) {

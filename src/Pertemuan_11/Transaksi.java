@@ -2,6 +2,7 @@
 package Pertemuan_11;
 
 public class Transaksi {
+
     private String detail;
     private int totalBayar;
     private int uangBayar;

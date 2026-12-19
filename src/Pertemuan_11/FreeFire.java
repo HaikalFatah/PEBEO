@@ -16,9 +16,11 @@ public class FreeFire extends LayananGame {
         System.out.println("2. 140 Diamonds - Rp20.000");
         System.out.println("3. 355 Diamonds - Rp50.000");
         System.out.println("4. 720 Diamonds - Rp100.000");
-        System.out.print("Pilih paket: ");
 
-        int pilihan = input.nextInt();
+        // Validasi pilihan paket
+        int pilihan = SistemTopUpGame.inputPilihan(
+            input, "Pilih paket: ", 1, 4
+        );
 
         switch (pilihan) {
             case 1:
@@ -37,9 +39,6 @@ public class FreeFire extends LayananGame {
                 namaPaket = "720 Diamonds";
                 harga = 100000;
                 break;
-            default:
-                System.out.println("Pilihan tidak valid!");
-                return false;
         }
 
         return true;

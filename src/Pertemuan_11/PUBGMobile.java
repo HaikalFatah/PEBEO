@@ -16,9 +16,11 @@ public class PUBGMobile extends LayananGame {
         System.out.println("2. 325 UC   - Rp75.000");
         System.out.println("3. 660 UC   - Rp150.000");
         System.out.println("4. 1800 UC  - Rp400.000");
-        System.out.print("Pilih paket: ");
 
-        int pilihan = input.nextInt();
+        // Validasi pilihan paket
+        int pilihan = SistemTopUpGame.inputPilihan(
+            input, "Pilih paket: ", 1, 4
+        );
 
         switch (pilihan) {
             case 1:
@@ -37,9 +39,6 @@ public class PUBGMobile extends LayananGame {
                 namaPaket = "1800 UC";
                 harga = 400000;
                 break;
-            default:
-                System.out.println("Pilihan tidak valid!");
-                return false;
         }
 
         return true;

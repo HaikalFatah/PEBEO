@@ -16,9 +16,11 @@ public class MobileLegends extends LayananGame {
         System.out.println("2. 172 Diamonds - Rp40.000");
         System.out.println("3. 257 Diamonds - Rp60.000");
         System.out.println("4. 344 Diamonds - Rp80.000");
-        System.out.print("Pilih paket: ");
 
-        int pilihan = input.nextInt();
+        // Validasi pilihan paket
+        int pilihan = SistemTopUpGame.inputPilihan(
+            input, "Pilih paket: ", 1, 4
+        );
 
         switch (pilihan) {
             case 1:
@@ -37,9 +39,6 @@ public class MobileLegends extends LayananGame {
                 namaPaket = "344 Diamonds";
                 harga = 80000;
                 break;
-            default:
-                System.out.println("Pilihan tidak valid!");
-                return false;
         }
 
         return true;
